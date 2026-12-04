@@ -1,11 +1,23 @@
 {
- "run_at": "2026-12-04T08:04:28+05:30",
+ "run_at": "2026-12-05T03:02:04+05:30",
  "steps": [
   {
+   "step": "bhavcopy 2026-12-04",
+   "ok": true,
+   "detail": "2995 rows, 0 adjustments"
+  },
+  {
+   "step": "indices 2026-12-04",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "step": "fii/dii",
-   "ok": false,
-   "detail": "https://www.nseindia.com/api/fiidiiTradeReact: HTTP 403"
+   "ok": true,
+   "detail": "2026-12-04 FII -456 cr, DII +743 cr"
   }
  ],
- "added": []
+ "added": [
+  "2026-12-04"
+ ]
 }
