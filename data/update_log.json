@@ -1,11 +1,23 @@
 {
- "run_at": "2026-12-08T17:54:25+05:30",
+ "run_at": "2026-12-09T05:40:58+05:30",
  "steps": [
+  {
+   "step": "bhavcopy 2026-12-08",
+   "ok": true,
+   "detail": "3002 rows, 0 adjustments"
+  },
+  {
+   "step": "indices 2026-12-08",
+   "ok": true,
+   "detail": ""
+  },
   {
    "step": "fii/dii",
    "ok": true,
-   "detail": "2026-12-07 already stored"
+   "detail": "2026-12-08 FII -10,230 cr, DII +14,879 cr"
   }
  ],
- "added": []
+ "added": [
+  "2026-12-08"
+ ]
 }
