@@ -1,10 +1,10 @@
 {
- "run_at": "2026-12-24T02:22:57+05:30",
+ "run_at": "2026-12-24T03:24:28+05:30",
  "steps": [
   {
    "step": "fii/dii",
-   "ok": false,
-   "detail": "https://www.nseindia.com/api/fiidiiTradeReact: HTTP 403"
+   "ok": true,
+   "detail": "2026-12-23 already stored"
   }
  ],
  "added": []
