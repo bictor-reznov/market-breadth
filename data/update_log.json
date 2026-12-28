@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-26T13:20:35+05:30",
+ "run_at": "2026-12-29T04:56:06+05:30",
  "steps": [
   {
    "step": "bhavcopy 2026-12-25",
@@ -7,10 +7,22 @@
    "detail": "no file (holiday)"
   },
   {
+   "step": "bhavcopy 2026-12-28",
+   "ok": true,
+   "detail": "3036 rows, 0 adjustments"
+  },
+  {
+   "step": "indices 2026-12-28",
+   "ok": true,
+   "detail": ""
+  },
+  {
    "step": "fii/dii",
    "ok": true,
-   "detail": "2026-12-24 already stored"
+   "detail": "2026-12-28 FII +1,298 cr, DII -442 cr"
   }
  ],
- "added": []
+ "added": [
+  "2026-12-28"
+ ]
 }
